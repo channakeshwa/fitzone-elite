@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { Dumbbell, Instagram, Youtube, Facebook, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -17,7 +18,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              The premier destination for high-performance training. Built for those who demand excellence in every rep.
+              The premier destination for high-performance training in Bangalore. Built for those who demand excellence in every rep.
             </p>
             <div className="flex gap-4">
               <Button size="icon" variant="outline" className="rounded-full border-muted"><Instagram className="w-4 h-4" /></Button>
@@ -45,8 +46,11 @@ export function Footer() {
           </div>
 
           <div className="space-y-6">
-            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Newsletter</h4>
-            <p className="text-muted-foreground text-sm">Receive performance insights directly to your inbox.</p>
+            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">HQ BANGALORE</h4>
+            <p className="text-muted-foreground text-sm">
+              77 Elite Plaza, Koramangala 4th Block,<br />
+              Bangalore, KA 560034
+            </p>
             <div className="flex gap-2">
               <input 
                 type="email" 
@@ -59,10 +63,10 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-bold text-muted-foreground uppercase tracking-[0.2em]">
-          <span>© 2024 FITZONE ELITE PERFORMANE GYM. ALL RIGHTS RESERVED.</span>
+          <span>© 2024 FITZONE ELITE PERFORMANCE GYM. ALL RIGHTS RESERVED.</span>
           <div className="flex gap-8">
-            <span>DESIGNED BY ELITE ARCHITECTS</span>
-            <span>EST. 2024</span>
+            <span>BANGALORE · CHENNAI · MUMBAI</span>
+            <span>EST. 2014</span>
           </div>
         </div>
       </div>

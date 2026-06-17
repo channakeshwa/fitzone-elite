@@ -1,12 +1,19 @@
+
+"use client";
+
+import { useState } from "react";
 import { Check, Crown, Flame, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Switch } from "@/components/ui/switch";
+import { Label } from "@/components/ui/label";
 
 const plans = [
   {
     name: "CORE Split",
     icon: Zap,
-    price: "49",
+    monthlyPrice: "999",
+    annualPrice: "9,999",
     tag: "Essential",
     features: [
       "Full Gym Access 24/7",
@@ -19,7 +26,8 @@ const plans = [
   {
     name: "ELITE Velocity",
     icon: Flame,
-    price: "99",
+    monthlyPrice: "1,999",
+    annualPrice: "19,999",
     tag: "Most Popular",
     features: [
       "Everything in CORE",
@@ -34,7 +42,8 @@ const plans = [
   {
     name: "SUMMIT Protocol",
     icon: Crown,
-    price: "199",
+    monthlyPrice: "3,499",
+    annualPrice: "34,999",
     tag: "Ultra-Premium",
     features: [
       "Everything in ELITE",
@@ -49,12 +58,25 @@ const plans = [
 ];
 
 export function MembershipPlans() {
+  const [isAnnual, setIsAnnual] = useState(false);
+
   return (
     <section id="plans" className="py-24 px-6 relative">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16 space-y-4">
+        <div className="text-center mb-12 space-y-4">
           <h2 className="text-4xl md:text-5xl font-headline font-bold">MEMBERSHIP ARCHITECTURE</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">Select the tier that aligns with your performance goals.</p>
+        </div>
+
+        <div className="flex items-center justify-center gap-4 mb-16">
+          <Label className={!isAnnual ? "text-foreground font-bold" : "text-muted-foreground"}>Monthly</Label>
+          <Switch 
+            checked={isAnnual}
+            onCheckedChange={setIsAnnual}
+          />
+          <Label className={isAnnual ? "text-foreground font-bold" : "text-muted-foreground"}>
+            Annual <span className="text-primary text-xs">(SAVE 20%)</span>
+          </Label>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
@@ -80,9 +102,11 @@ export function MembershipPlans() {
               </div>
 
               <div className="flex items-baseline gap-1 mb-8">
-                <span className="text-4xl font-headline font-black">$</span>
-                <span className="text-6xl font-headline font-black tracking-tighter">{plan.price}</span>
-                <span className="text-muted-foreground font-bold">/MO</span>
+                <span className="text-4xl font-headline font-black">₹</span>
+                <span className="text-6xl font-headline font-black tracking-tighter">
+                  {isAnnual ? plan.annualPrice : plan.monthlyPrice}
+                </span>
+                <span className="text-muted-foreground font-bold">{isAnnual ? "/YR" : "/MO"}</span>
               </div>
 
               <ul className="space-y-4 mb-10 flex-grow">
