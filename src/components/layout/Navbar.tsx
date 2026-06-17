@@ -19,11 +19,11 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Split Generator", href: "#ai-tool" },
-    { name: "Memberships", href: "#plans" },
-    { name: "The Cohort", href: "#trainers" },
-    { name: "The Vault", href: "#gallery" },
-    { name: "Contact", href: "#contact" },
+    { name: "Fitness Assessment", href: "/assessment" },
+    { name: "Memberships", href: "/#plans" },
+    { name: "Success Stories", href: "/success-stories" },
+    { name: "Nutrition Plans", href: "/nutrition" },
+    { name: "Contact", href: "/#contact" },
   ];
 
   return (

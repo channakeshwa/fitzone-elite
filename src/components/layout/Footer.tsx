@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { Dumbbell, Instagram, Youtube, Facebook, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -30,8 +29,19 @@ export function Footer() {
           <div className="space-y-6">
             <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Protocol</h4>
             <ul className="space-y-3">
-              {["Weight Training", "Strength Splits", "Functional Movement", "Recovery Therapy", "Nutrition Architecture"].map(item => (
-                <li key={item}><Link href="#" className="text-muted-foreground hover:text-primary transition-colors text-sm flex items-center justify-between group">{item} <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" /></Link></li>
+              {[
+                { name: "Fitness Assessment", href: "/assessment" },
+                { name: "Success Stories", href: "/success-stories" },
+                { name: "Nutrition Plans", href: "/nutrition" },
+                { name: "The Cohort", href: "/trainers" },
+                { name: "Elite Support", href: "/contact" }
+              ].map(item => (
+                <li key={item.name}>
+                  <Link href={item.href} className="text-muted-foreground hover:text-primary transition-colors text-sm flex items-center justify-between group">
+                    {item.name} 
+                    <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+                  </Link>
+                </li>
               ))}
             </ul>
           </div>
@@ -46,7 +56,7 @@ export function Footer() {
           </div>
 
           <div className="space-y-6">
-            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Elite Support</h4>
+            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Support</h4>
             <p className="text-muted-foreground text-sm">
               Global Support Network<br />
               Available 24/7 via digital channels

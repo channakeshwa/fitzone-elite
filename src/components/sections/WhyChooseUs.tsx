@@ -1,11 +1,10 @@
-
 import { ShieldCheck, Cpu, Clock, Trophy, Users, HeartPulse, MoveRight } from "lucide-react";
 import Link from "next/link";
 
 const features = [
   {
     icon: Cpu,
-    title: "AI Fitness Assessment",
+    title: "Fitness Assessment",
     description: "Neural algorithms architect your workout recommendation based on real-time biometric data.",
     href: "/assessment"
   },
@@ -29,13 +28,13 @@ const features = [
   },
   {
     icon: HeartPulse,
-    title: "Recovery & Nutrition",
+    title: "Nutrition Plans",
     description: "Dedicated recovery zones and precision diet architecture for your biology.",
     href: "/nutrition"
   },
   {
     icon: Users,
-    title: "Community Challenges",
+    title: "Success Stories",
     description: "Join the most motivated community of performance seekers and win challenges.",
     href: "/success-stories"
   }
