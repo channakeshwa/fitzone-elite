@@ -27,8 +27,8 @@ export function ConsultationForm() {
                   <Star className="w-5 h-5 fill-primary" />
                 </div>
                 <p className="text-sm text-muted-foreground italic">
-                  "Best gym in Bangalore hands down. The AI workout plans actually work and the equipment is top notch." 
-                  <span className="block mt-2 font-bold text-foreground not-italic">— Amit R. (Google Review)</span>
+                  "Best gym experience I've ever had. The AI workout plans actually work and the equipment is top notch." 
+                  <span className="block mt-2 font-bold text-foreground not-italic">— Amit R. (Verified Member)</span>
                 </p>
               </div>
             </div>
@@ -45,16 +45,16 @@ export function ConsultationForm() {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label>First Name</Label>
-                    <Input placeholder="Arjun" className="bg-background/50" />
+                    <Input placeholder="Your Name" className="bg-background/50" />
                   </div>
                   <div className="space-y-2">
                     <Label>Phone</Label>
-                    <Input placeholder="+91 98XXX XXXXX" className="bg-background/50" />
+                    <Input placeholder="+91 XXX XXX XXXX" className="bg-background/50" />
                   </div>
                 </div>
                 <div className="space-y-2">
                   <Label>Email</Label>
-                  <Input type="email" placeholder="arjun@example.com" className="bg-background/50" />
+                  <Input type="email" placeholder="email@example.com" className="bg-background/50" />
                 </div>
                 <div className="space-y-2">
                   <Label>Primary Fitness Goal</Label>

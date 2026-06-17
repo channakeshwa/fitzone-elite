@@ -124,7 +124,7 @@ export function MembershipPlans() {
                 variant={plan.featured ? "default" : "outline"}
                 className={`w-full h-14 text-lg font-bold ${plan.featured ? 'bg-accent hover:bg-accent/90' : 'border-muted hover:bg-muted/10'}`}
               >
-                SELECT TIER
+                START MEMBERSHIP
               </Button>
             </div>
           ))}

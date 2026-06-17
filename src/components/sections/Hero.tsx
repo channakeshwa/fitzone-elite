@@ -1,6 +1,6 @@
 
 import { Button } from "@/components/ui/button";
-import { MoveRight, Ticket } from "lucide-react";
+import { Ticket } from "lucide-react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import Link from "next/link";
@@ -13,7 +13,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <Image
           src={heroImg?.imageUrl || ""}
-          alt="FitZone Elite Bangalore"
+          alt="FitZone Elite Premium Gym"
           fill
           className="object-cover brightness-[0.4]"
           priority
@@ -29,29 +29,28 @@ export function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
             </span>
-            KORAMANGALA'S #1 PERFORMANCE GYM
+            JOIN THE ELITE SQUAD
           </div>
           
           <h1 className="text-6xl md:text-8xl font-headline font-bold leading-tight tracking-tighter">
-            BANGALORE'S <br/>
-            <span className="text-primary italic">ELITE</span> <br/>
-            SQUAD.
+            Transform Your Body. <br/>
+            <span className="text-primary italic">Elevate Your Life.</span>
           </h1>
           
           <p className="text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Experience the pinnacle of fitness in Bangalore. Ultra-modern equipment meets professional guidance in an environment built for high performance.
+            Premium fitness training, expert coaching, and personalized transformation programs designed to help you achieve your goals.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-            <Link href="#consultation">
+            <Link href="/assessment">
               <Button size="lg" className="h-14 px-8 text-lg font-bold gap-2 group transition-all hover:gap-4 w-full">
-                CLAIM FREE TRIAL PASS
+                START FREE TRIAL
                 <Ticket className="w-5 h-5" />
               </Button>
             </Link>
             <Link href="#plans">
               <Button variant="outline" size="lg" className="h-14 px-8 text-lg font-bold border-muted hover:bg-muted/10 w-full">
-                EXPLORE INR PRICING
+                VIEW MEMBERSHIP PLANS
               </Button>
             </Link>
           </div>
@@ -61,11 +60,18 @@ export function Hero() {
           <div className="grid grid-cols-2 gap-4 w-full max-w-md">
             <div className="bg-card/50 backdrop-blur-md p-8 rounded-2xl border border-white/5 space-y-2">
               <span className="text-4xl font-headline font-bold text-primary">5000+</span>
-              <p className="text-sm text-muted-foreground uppercase tracking-widest font-semibold">Active Members</p>
+              <p className="text-sm text-muted-foreground uppercase tracking-widest font-semibold">Members</p>
             </div>
             <div className="bg-card/50 backdrop-blur-md p-8 rounded-2xl border border-white/5 space-y-2 mt-8">
               <span className="text-4xl font-headline font-bold text-accent">10+</span>
-              <p className="text-sm text-muted-foreground uppercase tracking-widest font-semibold">Years in BLR</p>
+              <p className="text-sm text-muted-foreground uppercase tracking-widest font-semibold">Years Exp.</p>
+            </div>
+            <div className="col-span-2 bg-card/50 backdrop-blur-md p-6 rounded-2xl border border-white/5 flex items-center gap-4">
+              <div className="h-12 w-12 rounded-full bg-yellow-500/20 flex items-center justify-center text-yellow-500 font-bold">4.9</div>
+              <div>
+                <p className="text-sm font-bold">Google Rating</p>
+                <div className="flex text-yellow-500">{"★".repeat(5)}</div>
+              </div>
             </div>
           </div>
         </div>

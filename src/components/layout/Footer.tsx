@@ -18,7 +18,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              The premier destination for high-performance training in Bangalore. Built for those who demand excellence in every rep.
+              The premier destination for high-performance training. Built for those who demand excellence in every rep.
             </p>
             <div className="flex gap-4">
               <Button size="icon" variant="outline" className="rounded-full border-muted"><Instagram className="w-4 h-4" /></Button>
@@ -40,16 +40,16 @@ export function Footer() {
             <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Company</h4>
             <ul className="space-y-3">
               {["Careers", "Privacy Policy", "Terms of Access", "Press Kit", "Contact"].map(item => (
-                <li key={item}><Link href="#" className="text-muted-foreground hover:text-primary transition-colors text-sm">{item}</Link></li>
+                <li key={item}><Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors text-sm">{item}</Link></li>
               ))}
             </ul>
           </div>
 
           <div className="space-y-6">
-            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">HQ BANGALORE</h4>
+            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Elite Support</h4>
             <p className="text-muted-foreground text-sm">
-              77 Elite Plaza, Koramangala 4th Block,<br />
-              Bangalore, KA 560034
+              Global Support Network<br />
+              Available 24/7 via digital channels
             </p>
             <div className="flex gap-2">
               <input 
@@ -65,7 +65,7 @@ export function Footer() {
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-bold text-muted-foreground uppercase tracking-[0.2em]">
           <span>© 2024 FITZONE ELITE PERFORMANCE GYM. ALL RIGHTS RESERVED.</span>
           <div className="flex gap-8">
-            <span>BANGALORE · CHENNAI · MUMBAI</span>
+            <span>PREMIUM PERFORMANCE NETWORK</span>
             <span>EST. 2014</span>
           </div>
         </div>

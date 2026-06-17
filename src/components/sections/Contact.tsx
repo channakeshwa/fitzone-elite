@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -21,8 +22,8 @@ export function Contact() {
                   <MapPin className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg mb-1">HQ Location</h4>
-                  <p className="text-muted-foreground">77 High Performance Plaza, New York, NY 10001</p>
+                  <h4 className="font-bold text-lg mb-1">Global Hub</h4>
+                  <p className="text-muted-foreground">Premium Performance Center Network</p>
                 </div>
               </div>
               <div className="flex gap-6 items-start">
@@ -31,7 +32,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Communications</h4>
-                  <p className="text-muted-foreground">elite@fitzone.com</p>
+                  <p className="text-muted-foreground">info@fitzoneelite.com</p>
                 </div>
               </div>
               <div className="flex gap-6 items-start">
@@ -40,7 +41,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Direct Line</h4>
-                  <p className="text-muted-foreground">+1 (800) FIT-ELITE</p>
+                  <p className="text-muted-foreground">+91 9876543210</p>
                 </div>
               </div>
             </div>
@@ -53,11 +54,11 @@ export function Contact() {
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <Label htmlFor="name">Full Name</Label>
-                  <Input id="name" placeholder="John Wick" className="h-12 bg-background/50" />
+                  <Input id="name" placeholder="John Doe" className="h-12 bg-background/50" />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="email">Email Address</Label>
-                  <Input id="email" type="email" placeholder="john@continental.com" className="h-12 bg-background/50" />
+                  <Input id="email" type="email" placeholder="john@example.com" className="h-12 bg-background/50" />
                 </div>
               </div>
               <div className="space-y-2">

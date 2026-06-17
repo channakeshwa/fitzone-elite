@@ -22,11 +22,11 @@ export default function Home() {
       <Hero />
       <EquipmentBrands />
       <WhyChooseUs />
-      <AIWorkoutGenerator />
       <MembershipPlans />
-      <AddOnPackages />
       <Transformations />
       <BMICalculator />
+      <AIWorkoutGenerator />
+      <AddOnPackages />
       <Trainers />
       <ConsultationForm />
       <Gallery />
