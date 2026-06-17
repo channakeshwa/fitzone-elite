@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -9,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { Loader2, Sparkles, CheckCircle2, ArrowLeft } from "lucide-react";
+import { Loader2, Sparkles, CheckCircle2, ArrowLeft, Activity, Target } from "lucide-react";
 import Link from "next/link";
 
 export default function AssessmentPage() {
@@ -23,6 +22,7 @@ export default function AssessmentPage() {
   const handleGenerate = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setResult(null); // Clear previous result for visual feedback
     try {
       const data = await aiFitnessAssessment({
         age: parseInt(age),
@@ -39,7 +39,7 @@ export default function AssessmentPage() {
   };
 
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-background">
       <Navbar />
       <div className="pt-32 pb-24 px-6 max-w-7xl mx-auto">
         <Link href="/" className="inline-flex items-center gap-2 text-muted-foreground hover:text-primary mb-8 transition-colors">
@@ -86,19 +86,35 @@ export default function AssessmentPage() {
           </div>
 
           <div className="relative min-h-[500px]">
-            {result ? (
+            {loading ? (
+              <div className="h-full flex flex-col items-center justify-center p-12 text-center space-y-4">
+                <Loader2 className="w-12 h-12 text-primary animate-spin" />
+                <p className="text-muted-foreground font-bold uppercase tracking-widest animate-pulse">Running Neural Diagnostics...</p>
+              </div>
+            ) : result ? (
               <div className="space-y-6 animate-in fade-in slide-in-from-bottom-8 duration-700">
-                <Card className="bg-primary/5 border-primary/20">
+                <Card className="bg-primary/5 border-primary/20 overflow-hidden">
+                  <div className="h-1 bg-primary w-full" />
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2 text-primary">
-                      <Sparkles className="w-5 h-5" />
-                      YOUR PERFORMANCE SUMMARY
+                      <Activity className="w-5 h-5" />
+                      PHYSIOLOGICAL ANALYSIS
                     </CardTitle>
                   </CardHeader>
-                  <CardContent className="space-y-4">
-                    <p className="text-lg italic text-foreground/90 leading-relaxed">"{result.summary}"</p>
+                  <CardContent className="space-y-6">
                     <div className="p-4 bg-background/50 rounded-xl border border-white/5">
-                      <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground mb-2">Recommendation</h4>
+                      <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground mb-2 flex items-center gap-2">
+                        <Sparkles className="w-4 h-4 text-primary" />
+                        Executive Summary
+                      </h4>
+                      <p className="text-foreground italic leading-relaxed">"{result.summary}"</p>
+                    </div>
+                    
+                    <div className="p-4 bg-background/50 rounded-xl border border-white/5">
+                      <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground mb-2 flex items-center gap-2">
+                        <Target className="w-4 h-4 text-accent" />
+                        Strategic Protocol
+                      </h4>
                       <p className="text-foreground">{result.recommendation}</p>
                     </div>
                   </CardContent>
@@ -106,7 +122,7 @@ export default function AssessmentPage() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <Card className="bg-secondary/20 border-white/5">
-                    <CardHeader><CardTitle className="text-sm uppercase tracking-widest">Sample Protocol</CardTitle></CardHeader>
+                    <CardHeader><CardTitle className="text-sm uppercase tracking-widest">Target Exercises</CardTitle></CardHeader>
                     <CardContent>
                       <ul className="space-y-2">
                         {result.sampleExercises.map((ex, i) => (
@@ -119,9 +135,9 @@ export default function AssessmentPage() {
                     </CardContent>
                   </Card>
                   <Card className="bg-accent/5 border-accent/20">
-                    <CardHeader><CardTitle className="text-sm uppercase tracking-widest text-accent">Nutrition Tip</CardTitle></CardHeader>
+                    <CardHeader><CardTitle className="text-sm uppercase tracking-widest text-accent">Elite Nutrition Secret</CardTitle></CardHeader>
                     <CardContent>
-                      <p className="text-sm">{result.nutritionalTip}</p>
+                      <p className="text-sm font-medium leading-relaxed">{result.nutritionalTip}</p>
                     </CardContent>
                   </Card>
                 </div>
@@ -131,7 +147,7 @@ export default function AssessmentPage() {
                 <div className="p-6 rounded-full bg-muted/20">
                   <Sparkles className="w-12 h-12 text-muted-foreground opacity-20" />
                 </div>
-                <h3 className="text-xl font-headline font-bold text-muted-foreground/50 uppercase tracking-widest">Awaiting Analysis</h3>
+                <h3 className="text-xl font-headline font-bold text-muted-foreground/50 uppercase tracking-widest">Awaiting Profile Input</h3>
               </div>
             )}
           </div>
