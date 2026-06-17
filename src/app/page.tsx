@@ -22,6 +22,7 @@ export default function Home() {
       <Hero />
       <EquipmentBrands />
       <WhyChooseUs />
+      <Gallery />
       <MembershipPlans />
       <Transformations />
       <BMICalculator />
@@ -29,7 +30,6 @@ export default function Home() {
       <AddOnPackages />
       <Trainers />
       <ConsultationForm />
-      <Gallery />
       <Contact />
       <Footer />
       <WhatsAppButton />

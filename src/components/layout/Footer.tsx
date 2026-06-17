@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { Dumbbell, Instagram, Youtube, Facebook, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -17,24 +18,24 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              The premier destination for high-performance training. Built for those who demand excellence in every rep.
+              Premium 4-star fitness destination. Architecting transformations through science, technology, and elite coaching.
             </p>
             <div className="flex gap-4">
-              <Button size="icon" variant="outline" className="rounded-full border-muted"><Instagram className="w-4 h-4" /></Button>
-              <Button size="icon" variant="outline" className="rounded-full border-muted"><Youtube className="w-4 h-4" /></Button>
-              <Button size="icon" variant="outline" className="rounded-full border-muted"><Facebook className="w-4 h-4" /></Button>
+              <Button size="icon" variant="outline" className="rounded-full border-white/10 hover:border-primary transition-colors"><Instagram className="w-4 h-4" /></Button>
+              <Button size="icon" variant="outline" className="rounded-full border-white/10 hover:border-primary transition-colors"><Youtube className="w-4 h-4" /></Button>
+              <Button size="icon" variant="outline" className="rounded-full border-white/10 hover:border-primary transition-colors"><Facebook className="w-4 h-4" /></Button>
             </div>
           </div>
 
           <div className="space-y-6">
-            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Protocol</h4>
+            <h4 className="font-headline font-bold text-sm uppercase tracking-[0.2em] text-foreground">Services</h4>
             <ul className="space-y-3">
               {[
                 { name: "Fitness Assessment", href: "/assessment" },
-                { name: "Success Stories", href: "/success-stories" },
+                { name: "The Vault (Gallery)", href: "/#gallery" },
                 { name: "Nutrition Plans", href: "/nutrition" },
-                { name: "The Cohort", href: "/trainers" },
-                { name: "Elite Support", href: "/contact" }
+                { name: "Trainers", href: "/trainers" },
+                { name: "Support", href: "/contact" }
               ].map(item => (
                 <li key={item.name}>
                   <Link href={item.href} className="text-muted-foreground hover:text-primary transition-colors text-sm flex items-center justify-between group">
@@ -47,27 +48,26 @@ export function Footer() {
           </div>
 
           <div className="space-y-6">
-            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Company</h4>
+            <h4 className="font-headline font-bold text-sm uppercase tracking-[0.2em] text-foreground">Company</h4>
             <ul className="space-y-3">
-              {["Careers", "Privacy Policy", "Terms of Access", "Press Kit", "Contact"].map(item => (
+              {["About Us", "Privacy Policy", "Terms of Access", "Contact"].map(item => (
                 <li key={item}><Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors text-sm">{item}</Link></li>
               ))}
             </ul>
           </div>
 
           <div className="space-y-6">
-            <h4 className="font-headline font-bold text-lg uppercase tracking-widest">Support</h4>
-            <p className="text-muted-foreground text-sm">
-              Global Support Network<br />
-              Available 24/7 via digital channels
+            <h4 className="font-headline font-bold text-sm uppercase tracking-[0.2em] text-foreground">Stay Updated</h4>
+            <p className="text-muted-foreground text-xs leading-relaxed">
+              Join our newsletter for weekly training tips and early access to membership offers.
             </p>
             <div className="flex gap-2">
               <input 
                 type="email" 
                 placeholder="EMAIL ADDRESS" 
-                className="bg-card border border-white/5 rounded-lg px-4 py-2 text-xs w-full focus:outline-none focus:border-primary transition-colors"
+                className="bg-card border border-white/5 rounded-lg px-4 py-2 text-[10px] w-full focus:outline-none focus:border-primary transition-colors uppercase font-bold"
               />
-              <Button size="sm" className="font-bold">JOIN</Button>
+              <Button size="sm" className="font-black text-[10px] uppercase">JOIN</Button>
             </div>
           </div>
         </div>
@@ -75,7 +75,10 @@ export function Footer() {
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-bold text-muted-foreground uppercase tracking-[0.2em]">
           <span>© 2024 FITZONE ELITE PERFORMANCE GYM. ALL RIGHTS RESERVED.</span>
           <div className="flex gap-8">
-            <span>PREMIUM PERFORMANCE NETWORK</span>
+            <span className="flex items-center gap-2">
+              <div className="w-1 h-1 rounded-full bg-primary" />
+              4.9 GOOGLE RATING
+            </span>
             <span>EST. 2014</span>
           </div>
         </div>

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -19,11 +20,11 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Fitness Assessment", href: "/assessment" },
+    { name: "Assessment", href: "/assessment" },
     { name: "Memberships", href: "/#plans" },
-    { name: "Success Stories", href: "/success-stories" },
-    { name: "Nutrition Plans", href: "/nutrition" },
-    { name: "Contact", href: "/#contact" },
+    { name: "The Vault", href: "/#gallery" },
+    { name: "Nutrition", href: "/nutrition" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -33,10 +34,10 @@ export function Navbar() {
     )}>
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-10 h-10 bg-primary flex items-center justify-center rounded-xl transform group-hover:rotate-12 transition-transform">
+          <div className="w-10 h-10 bg-primary flex items-center justify-center rounded-xl transform group-hover:rotate-12 transition-transform shadow-lg shadow-primary/20">
             <Dumbbell className="text-white w-6 h-6" />
           </div>
-          <span className="text-2xl font-headline font-black tracking-tighter">
+          <span className="text-2xl font-headline font-black tracking-tighter uppercase">
             FITZONE <span className="text-primary">ELITE</span>
           </span>
         </Link>
@@ -48,15 +49,17 @@ export function Navbar() {
               <Link 
                 key={link.name} 
                 href={link.href} 
-                className="text-sm font-bold uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors"
+                className="text-[10px] font-black uppercase tracking-[0.2em] text-muted-foreground hover:text-primary transition-colors"
               >
                 {link.name}
               </Link>
             ))}
           </div>
-          <Button className="h-12 px-8 font-black tracking-widest rounded-full">
-            MEMBERSHIP ACCESS
-          </Button>
+          <Link href="/#plans">
+            <Button className="h-11 px-6 font-black tracking-widest rounded-full text-[10px] uppercase">
+              JOIN NOW
+            </Button>
+          </Link>
         </div>
 
         {/* Mobile Toggle */}
@@ -81,8 +84,8 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button size="lg" className="w-full h-16 font-black tracking-widest mt-4">
-            JOIN NOW
+          <Button size="lg" className="w-full h-16 font-black tracking-widest mt-4 uppercase">
+            MEMBERSHIP ACCESS
           </Button>
         </div>
       )}
